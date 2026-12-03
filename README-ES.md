@@ -274,6 +274,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [CF Manager](https://github.com/hefy2027/cf-manager) | Panel multicuenta de Cloudflare para Workers/Pages, DNS, KV/D1/R2, Workers AI y Browser Rendering. Backend Express autoalojado o Pages/Hono, con API compatible con OpenAI. Licencia MIT. | <https://mgrcf.pages.dev/admin/> | En mantenimiento |
 | [CloudSSH](https://github.com/newbietan/CloudSSH) | Terminal SSH web en Workers, Durable Objects y TCP Sockets, con pestañas, autenticación por claves, transferencias SFTP/trzsz, servidores de salto y asistente de operaciones IA con confirmación humana. | <https://ssh.newbietan.cn> | En mantenimiento |
 | [ai-token-checkin-workers](https://github.com/DewellNaa/ai-token-checkin-workers) | Automatiza el registro diario de asistentes de programación IA con Cloudflare Workers, Cron y KV; incluye renovación de tokens OAuth, alertas de Feishu y comprobaciones de estado. Licencia MIT. | <https://github.com/DewellNaa/ai-token-checkin-workers> | En mantenimiento |
+| [Doxa](https://github.com/Doxahq/doxa) | Plataforma de documentación con IA y de código abierto que escribe la documentación a partir de tu repositorio de GitHub y la actualiza cuando haces merge. Los sitios de documentación, el agente y el servidor MCP funcionan en Cloudflare Workers, Durable Objects, Workflows, Containers y R2. La API también usa AWS. El plan gratuito incluye el hosting y el servidor MCP. Licencia Apache 2.0. | <https://doxa.so> | En mantenimiento |
 
 
 ## Tutoriales

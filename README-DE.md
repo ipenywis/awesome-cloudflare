@@ -245,6 +245,7 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [CF Manager](https://github.com/hefy2027/cf-manager) | Cloudflare-Verwaltung für mehrere Konten mit Workers/Pages, DNS, KV/D1/R2, Workers AI und Browser Rendering. Mit selbst gehostetem Express- oder Pages/Hono-Backend und OpenAI-kompatibler API. MIT-Lizenz. | <https://mgrcf.pages.dev/admin/> | Wird gewartet |
 | [CloudSSH](https://github.com/newbietan/CloudSSH) | Web-SSH-Terminal auf Workers, Durable Objects und TCP Sockets mit Sitzungstabs, Schlüsselauthentifizierung, SFTP/trzsz, Sprungservern und KI-Betriebsassistent mit menschlicher Bestätigung. | <https://ssh.newbietan.cn> | Wird gewartet |
 | [ai-token-checkin-workers](https://github.com/DewellNaa/ai-token-checkin-workers) | Automatisiert tägliche Check-ins für KI-Programmierassistenten mit Cloudflare Workers, Cron und KV sowie OAuth-Token-Erneuerung, Feishu-Benachrichtigungen und Statusprüfungen. MIT-Lizenz. | <https://github.com/DewellNaa/ai-token-checkin-workers> | Wird gewartet |
+| [Doxa](https://github.com/Doxahq/doxa) | Open-Source-KI-Dokumentationsplattform, die Dokumentation aus deinem GitHub-Repository schreibt und sie nach jedem Merge aktualisiert. Die Dokumentationsseiten, der Agent und der MCP-Server laufen auf Cloudflare Workers, Durable Objects, Workflows, Containers und R2. Die API nutzt zusätzlich AWS. Der kostenlose Tarif enthält Hosting und den MCP-Server. Apache-2.0-Lizenz. | <https://doxa.so> | Wird gewartet |
 
 
 ## Tutorials
